@@ -1,3 +1,5 @@
+[![中文版](https://img.shields.io/badge/Language-中文-blue)](README_zh.md)
+
 # Autonomous Feature Developer
 
 An autonomous skill that implements new features in webapp projects with minimal user intervention. Follows a full lifecycle: requirement analysis, planning, implementation, testing, debugging, iteration, and delivery with development report.
